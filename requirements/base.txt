@@ -22,7 +22,7 @@ cachecontrol==0.14.3
     # via firebase-admin
 cachetools==6.2.1
     # via google-auth
-certifi==2025.10.5
+certifi==2026.10.23
     # via
     #   httpcore
     #   httpx
