@@ -38,7 +38,7 @@ cachetools==6.2.1
     # via
     #   -r requirements/base.txt
     #   google-auth
-certifi==2025.10.5
+certifi==2026.10.23
     # via
     #   -r requirements/base.txt
     #   httpcore
@@ -82,7 +82,7 @@ defusedxml==0.7.1
     #   social-auth-core
 didkit==0.3.3
     # via -r requirements/base.txt
-django==5.2.7
+django==5.2.20
     # via
     #   -r requirements/base.txt
     #   django-appconf
@@ -160,7 +160,7 @@ django-waffle==5.0.0
     #   edx-toggles
 django-webpack-loader==3.2.1
     # via -r requirements/base.txt
-djangorestframework==3.16.1
+djangorestframework==3.18.2
     # via
     #   -r requirements/base.txt
     #   django-config-models
@@ -388,7 +388,7 @@ path==16.16.0
     # via
     #   -r requirements/base.txt
     #   edx-i18n-tools
-pillow==12.0.0
+pillow==13.0.0
     # via -r requirements/base.txt
 polib==1.2.0
     # via

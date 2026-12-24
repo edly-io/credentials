@@ -22,7 +22,7 @@ cachecontrol==0.14.3
     # via firebase-admin
 cachetools==6.2.1
     # via google-auth
-certifi==2025.10.5
+certifi==2026.10.23
     # via
     #   httpcore
     #   httpx
@@ -54,7 +54,7 @@ defusedxml==0.7.1
     #   social-auth-core
 didkit==0.3.3
     # via -r requirements/base.in
-django==5.2.7
+django==5.2.20
     # via
     #   -r requirements/base.in
     #   django-appconf
@@ -124,7 +124,7 @@ django-waffle==5.0.0
     #   edx-toggles
 django-webpack-loader==3.2.1
     # via -r requirements/base.in
-djangorestframework==3.16.1
+djangorestframework==3.18.2
     # via
     #   -r requirements/base.in
     #   django-config-models
@@ -281,7 +281,7 @@ packaging==25.0
     # via drf-yasg
 path==16.16.0
     # via edx-i18n-tools
-pillow==12.0.0
+pillow==13.0.0
     # via -r requirements/base.in
 polib==1.2.0
     # via edx-i18n-tools
