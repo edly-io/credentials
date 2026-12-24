@@ -372,6 +372,28 @@ class RenderCredentialViewTests(SiteMixin, TestCase):
                 "{}, {}, and {}".format(orgs[0].display_name, orgs[1].display_name, orgs[2].display_name),
             )
 
+    @ddt.data(
+        ("openedx", "Professional Certificate", "Professional Certificate | {site_name}"),
+        ("rwaq", "Masters", "شهادة ajb Program | Rwaq"),
+    )
+    @ddt.unpack
+    @responses.activate
+    def test_page_title(self, theme_name, program_type, expected_title):
+        """
+        Verify that the page title, which becomes the saved PDF file name, is specific to the Rwaq theme.
+        """
+        self.site.siteconfiguration.theme_name = theme_name
+        self.site.siteconfiguration.platform_name = "Rwaq"
+        self.site.siteconfiguration.save()
+        self.PROGRAM_TYPE = program_type  # the rwaq theme only has masters and microbachelors certificates
+        orgs = [self._create_organization_details() for _ in range(2)]
+        orgs[0].key = "ajb"
+
+        response = self._render_user_credential(custom_orgs=orgs)
+
+        title = response.content.decode().split("<title>")[1].split("</title>")[0]
+        self.assertEqual(title.strip(), expected_title.format(site_name=self.site.name))
+
     def test_render_verified_name(self):
         """
         Verify that the view renders certificates correctly if the user choose
