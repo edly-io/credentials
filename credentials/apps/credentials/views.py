@@ -217,6 +217,7 @@ class RenderCredential(SocialMediaMixin, ThemeViewMixin, TemplateView):
             "credential": self.get_credential_template(),
             "footer": self.select_theme_template(["_footer.html"]),
             "header": self.select_theme_template(["_header.html"]),
+            "title": self.select_theme_template(["_title.html"]),
         }
 
 
@@ -313,6 +314,7 @@ class ExampleCredential(SocialMediaMixin, ThemeViewMixin, TemplateView):
                     ),
                     "footer": self.select_theme_template(["_footer.html"]),
                     "header": self.select_theme_template(["_header.html"]),
+                    "title": self.select_theme_template(["_title.html"]),
                 },
                 "page_title": program_details.type,
                 "program_name": program_details.title,
