@@ -388,7 +388,7 @@ path==16.16.0
     # via
     #   -r requirements/base.txt
     #   edx-i18n-tools
-pillow==12.0.0
+pillow==13.0.0
     # via -r requirements/base.txt
 polib==1.2.0
     # via

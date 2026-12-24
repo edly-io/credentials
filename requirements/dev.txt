@@ -455,7 +455,7 @@ pathspec==0.12.1
     #   -r requirements/test.txt
     #   black
     #   mypy
-pillow==12.0.0
+pillow==13.0.0
     # via -r requirements/test.txt
 platformdirs==4.5.0
     # via
