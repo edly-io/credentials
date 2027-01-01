@@ -46,7 +46,7 @@ class JwtMixin:
 
         return {
             "iss": self.JWT_ISSUER,
-            "sub": user.pk,
+            "sub": str(user.pk),
             "aud": self.JWT_AUDIENCE,
             "nonce": "dummy-nonce",
             "exp": now + ttl,
